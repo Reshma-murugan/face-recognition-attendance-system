@@ -1,0 +1,74 @@
+# Database files
+*.sqlite3
+*.db
+*.sqlite
+
+# Media files with student data
+media/
+static/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large binary files
+*.whl
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+
+# Django specific
+*.pot
+*.mo
+.local/
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# Temporary files
+*.tmp
+*.bak
+img.jpg
+
+# Local scripts (not for others)
+*.bat
+*.cmd
+
+# Environment variables
+.env
+.env.local
+
+# SQL dump (schema only, not data)
+-- SQLite.sql
